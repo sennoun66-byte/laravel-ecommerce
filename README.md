@@ -94,7 +94,7 @@ Created by the seeder (`database/seeders/ShopSeeder.php`, where you can change t
 
 | Role     | Email               | Password   |
 |----------|---------------------|------------|
-| Admin    | sennoun66@gmail.com   | `marwan44` |
+| Admin    | sennoun@gmail.com   | `marwan44` |
 | Customer | customer@gmail.com  | `marwan44` |
 
 - **Admin**: can access `/admin`, and create, edit and delete products and categories.
